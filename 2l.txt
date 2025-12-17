@@ -1,0 +1,13 @@
+@echo off set "cotalog=%1" set "rashirenie=%2" if not exist "%catalog%"( echo catalog %catalog% not found exit /b 1 ) echo files %rashirenie% in catalog %catalog% dir "%catalog%*.%rashirenie%"/b/a-d
+
+@echo off set /p n=enter number set max=%n% set min=%n% goto onlyl :repit set /p n=enter number :onlyl if %n% ==- goto :stop if %n% lss Smin set min=%n% if in% gtr %max% set max=%n% goto repit :stop echo min number is %min% echo max number is %max%
+
+@echo off set c=%1 set t=%2 dir %1*.%2
+
+@echo off for %%a in (%1*.*)do ( if exist %2%%~nxf echo %%a )
+
+@echo off set /p f= enter f set /a fact=1 set /a i=1
+
+:Loop if %i% gtr %f% goto exit set \a fact=fact*i set \a i = i+1 goto loop
+
+:exit echo fact is %fact%
